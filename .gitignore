@@ -1,0 +1,15 @@
+.DS_Store
+*.o
+*.out
+*.exe
+a.out
+*.dSYM/
+build/
+dist/
+*.dat
+*.bin
+*.db
+*.pdf
+*.docx
+__pycache__/
+.ipynb_checkpoints/
